@@ -1,5 +1,5 @@
 {
-  "name": "admin-dashboard",
+  "name": "pulse-dashboard",
   "version": "1.0.0",
   "scripts": {
     "dev": "vite",
